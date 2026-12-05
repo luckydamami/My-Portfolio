@@ -12,7 +12,7 @@ function EducationSection() {
     >
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          eyebrow="05 / EDUCATION"
+          eyebrow="EDUCATION"
           title="My academic background."
           description="My educational qualifications and academic journey."
           id="education-heading"

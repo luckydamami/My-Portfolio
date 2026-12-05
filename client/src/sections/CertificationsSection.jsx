@@ -11,7 +11,7 @@ function CertificationsSection() {
     >
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          eyebrow="06 / CERTIFICATIONS"
+          eyebrow="CERTIFICATIONS"
           title="Learning beyond academics."
           description="Certifications and foundational learning that support my technical journey."
           id="certifications-heading"

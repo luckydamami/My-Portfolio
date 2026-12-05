@@ -240,7 +240,7 @@ export default function ExperienceSection() {
       <style>{shineStyles}</style>
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          eyebrow="04 / EXPERIENCE"
+          eyebrow="EXPERIENCE"
           title="My professional journey."
           description="My internship experience and practical exposure to software development."
           id="experience-heading"

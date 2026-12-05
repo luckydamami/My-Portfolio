@@ -115,7 +115,7 @@ function ContactSection() {
       <div className="mx-auto max-w-6xl">
         {/* Section Heading */}
         <SectionHeading
-          eyebrow="07 / CONTACT"
+          eyebrow="CONTACT"
           title="Let's start a conversation."
           description="Have an opportunity, collaboration idea or just want to connect? Send me a message."
           id="contact-heading"
